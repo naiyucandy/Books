@@ -5,10 +5,8 @@ import javax.persistence.Entity;
 import javax.persistence.GeneratedValue;
 import javax.persistence.GenerationType;
 import javax.persistence.Id;
-import javax.persistence.Table;
 
 @Entity
-@Table(name = "book")
 public class Book {
 	@Id
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -22,18 +20,8 @@ public class Book {
 	private int price;
 	@Column(name = "dccquantity", nullable = false)
 	private int quantity;
-	
-	public Book() {}
-	
-	public Book(int id, String title, String author, int price, int quantity) {
-		super();
-		this.id = id;
-		this.title = title;
-		this.author = author;
-		this.price = price;
-		this.quantity = quantity;
-	}
-	
+
+
 	public int getId() {
 		return id;
 	}

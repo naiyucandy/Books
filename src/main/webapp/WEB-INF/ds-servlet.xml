@@ -36,8 +36,8 @@
     <bean id="dataSource"
         class="org.apache.commons.dbcp.BasicDataSource" destroy-method="close"
         p:driverClassName="com.mysql.cj.jdbc.Driver"
-        p:url="jdbc:mysql://localhost/abm_agus?serverTimezone=UTC" p:username="agusdcc"
-        p:password="password" />
+        p:url="jdbc:mysql://localhost/abm_agus?serverTimezone=UTC" p:username="root"
+        p:password="114514" />
 
 
         <bean id="sessionFactory" 

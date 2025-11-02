@@ -14,7 +14,7 @@ import ar.com.dcc.agus.books.model.Book;
 public class BookService {
 	
 	 @Autowired
-	    BookDao bookDao;
+	    private BookDao bookDao;
 	 
 	    @Transactional
 	    public List<Book> listBooks() {
