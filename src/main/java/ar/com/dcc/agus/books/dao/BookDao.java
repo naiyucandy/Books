@@ -46,7 +46,7 @@ public class BookDao {
  		List<Book> results = query.getResultList();
  		return results;
 	 }
-	//使用字符串引用
+	//使用字符串获取id
 	public Book getBookById(int bookId) {
 		Session session = this.sessionFactory.getCurrentSession();
 		CriteriaBuilder cb = session.getCriteriaBuilder();
