@@ -52,6 +52,7 @@ public class BookDao {
 		CriteriaBuilder cb = session.getCriteriaBuilder();
 		CriteriaQuery<Book> cr = cb.createQuery(Book.class);
 		Root<Book> root = cr.from(Book.class);
+		System.out.println("test1");
 		cr.select(root).where(cb.equal(root.get("id"), bookId));
 
 		TypedQuery<Book> query = session.createQuery(cr);
